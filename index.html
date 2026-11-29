@@ -43,9 +43,9 @@
 body{min-height:100dvh;color:var(--ink);font:16px/1.65 "Palatino Linotype",Palatino,Georgia,serif;padding:20px 14px 60px}
 html{background:#1d1236}
 #space{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
-body::before,body::after{content:"";position:fixed;inset:-15%;z-index:-1;pointer-events:none}
-body::before{background:radial-gradient(ellipse 55% 45% at 25% 20%,#5a3d8f 0,transparent 70%),radial-gradient(ellipse 50% 40% at 80% 70%,#4a2f7c 0,transparent 70%),radial-gradient(ellipse 60% 50% at 50% 100%,#6a4a9c 0,transparent 70%);filter:blur(30px);opacity:.75;animation:mist 38s ease-in-out infinite alternate}
-body::after{background:radial-gradient(ellipse 45% 35% at 70% 15%,rgba(220,179,108,.16) 0,transparent 70%),radial-gradient(ellipse 50% 40% at 15% 80%,rgba(209,122,164,.14) 0,transparent 70%);filter:blur(18px);animation:mist2 55s ease-in-out infinite alternate}
+body::before,body::after{content:"";position:fixed;inset:-8%;z-index:-1;pointer-events:none}
+body::before{background:radial-gradient(ellipse 55% 45% at 25% 20%,#5a3d8f 0,transparent 70%),radial-gradient(ellipse 50% 40% at 80% 70%,#4a2f7c 0,transparent 70%),radial-gradient(ellipse 60% 50% at 50% 100%,#6a4a9c 0,transparent 70%);opacity:.75;will-change:transform;animation:mist 60s ease-in-out infinite alternate}
+body::after{background:radial-gradient(ellipse 45% 35% at 70% 15%,rgba(220,179,108,.16) 0,transparent 70%),radial-gradient(ellipse 50% 40% at 15% 80%,rgba(209,122,164,.14) 0,transparent 70%);will-change:transform;animation:mist2 80s ease-in-out infinite alternate}
 @keyframes mist{from{transform:translate3d(-4%,-2%,0) scale(1)}to{transform:translate3d(5%,4%,0) scale(1.15)}}
 @keyframes mist2{from{transform:translate3d(4%,3%,0) scale(1.1)}to{transform:translate3d(-5%,-3%,0) scale(1)}}
 @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
@@ -83,6 +83,35 @@ input,select{background:#0f0820;border:1px solid var(--line);border-radius:3px;p
 details{border-top:1px solid var(--line);padding:9px 0}summary{cursor:pointer;color:var(--gold)}
 svg text{font-family:inherit}
 footer{margin-top:28px;text-align:center;font-size:13px;color:var(--dim)}footer a{color:inherit}
+
+body{font-size:15px;line-height:1.55;padding:14px 12px 36px}
+p{margin:0 0 .55em}
+header{margin-bottom:8px}
+h1{font-size:clamp(24px,4.2vw,34px)}
+.tabs{margin-bottom:10px;gap:6px}
+.lang,.tab{border-radius:999px;padding:4px 14px;font-size:14px}
+.signs{grid-template-columns:repeat(6,1fr);gap:5px;margin-bottom:10px}
+@media(min-width:700px){.signs{grid-template-columns:repeat(12,1fr)}}
+.chip{padding:5px 2px;font-size:11.5px;border-radius:8px;transition:background .12s,border-color .12s}
+.chip b{font-size:20px;line-height:1.25}
+.chip:active,.tab:active,.seg button:active{transform:scale(.96)}
+.bar{margin-bottom:10px;gap:10px}
+.card{padding:14px 16px;border-radius:14px;box-shadow:0 6px 24px rgba(8,3,20,.35)}
+@media(min-width:860px){.grid.two{grid-template-columns:250px minmax(0,1fr);gap:14px}}
+.side{text-align:center}.wheelbox{max-width:220px;margin:0 auto}
+.sidename{color:var(--gold2);font-size:18px;letter-spacing:.08em;margin-top:2px}
+.chips2{display:flex;gap:6px;justify-content:center;margin:6px 0}
+.chips2 span,.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 11px;font-size:12.5px;color:var(--dim)}
+.badge{color:var(--gold);border-color:var(--gold);margin-bottom:2px}
+.side .lucky{justify-content:center}.lucky span{font-size:12.5px;padding:1px 10px}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.head h2{margin:0;font-size:22px;color:var(--gold2)}.rng{font-size:13px;color:var(--dim)}
+.q{margin:8px 0 10px;font-size:15px}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:12px 0}
+.area{border:1px solid var(--line);border-radius:10px;padding:7px 10px;background:rgba(15,8,32,.4);font-size:12.5px;line-height:1.4}
+.area b{font-weight:400;color:var(--gold);margin-right:4px;font-size:14px}.area span:last-child{display:block;color:var(--dim);margin-top:2px}
+details.more{border:1px solid var(--line);border-radius:10px;padding:7px 12px;margin:10px 0;font-size:14px}
+details.more p{margin:.45em 0}details.more[open] summary{margin-bottom:4px}
 </style>
 </head>
 <body>
@@ -97,18 +126,21 @@ footer{margin-top:28px;text-align:center;font-size:13px;color:var(--dim)}footer 
 </main>
 <footer id="credit"></footer>
 <script>
-/* Slowly drifting starfield */
+/* Slowly drifting starfield: sprites, ~30 fps, paused while hidden */
 (function(){
-var c=document.getElementById('space'),x=c.getContext('2d'),W,H,dpr,st=[],last=0,
+var c=document.getElementById('space'),x=c.getContext('2d'),W,H,st=[],last=0,tid,
  still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,
- L=[{n:1,sp:3,r:.7,a:.45},{n:.45,sp:7,r:1.1,a:.7},{n:.16,sp:14,r:1.7,a:.95}],
- C=['241,213,149','239,230,247','190,170,235','255,255,255'];
+ L=[{n:1,sp:3,r:2.4,a:.45},{n:.45,sp:7,r:3.4,a:.7},{n:.16,sp:14,r:6,a:.95}],
+ C=['241,213,149','239,230,247','190,170,235','255,255,255'],SP=C.map(function(col){
+  var s=document.createElement('canvas');s.width=s.height=32;var g=s.getContext('2d'),r=g.createRadialGradient(16,16,0,16,16,16);
+  r.addColorStop(0,'rgba('+col+',1)');r.addColorStop(.16,'rgba('+col+',.9)');r.addColorStop(.4,'rgba('+col+',.16)');r.addColorStop(1,'rgba('+col+',0)');
+  g.fillStyle=r;g.fillRect(0,0,32,32);return s});
 function init(){
- dpr=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
+ var dpr=Math.min(window.devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;
  c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
- var base=Math.round(W*H/5500);st=[];
+ var base=Math.round(W*H/11000);st=[];
  L.forEach(function(l,li){for(var i=0;i<base*l.n;i++)st.push({x:Math.random()*W,y:Math.random()*H,l:li,
-  c:C[Math.random()*C.length|0],p:Math.random()*6.28,t:.4+Math.random()*1.2,s:.6+Math.random()*.8})});
+  c:Math.random()*C.length|0,p:Math.random()*6.28,t:.4+Math.random()*1.2,s:.6+Math.random()*.8})});
  draw(0);
 }
 function draw(dt){
@@ -116,16 +148,17 @@ function draw(dt){
  var now=performance.now()/1000;
  for(var i=0;i<st.length;i++){var s=st[i],l=L[s.l];
   s.x+=l.sp*dt*.8;s.y+=l.sp*dt*.35;
-  if(s.x>W+4)s.x=-4;if(s.y>H+4)s.y=-4;
-  var tw=.65+.35*Math.sin(now*s.t+s.p),a=l.a*tw*s.s>1?1:l.a*tw*s.s,r=l.r*s.s;
-  x.fillStyle='rgba('+s.c+','+a+')';
-  x.beginPath();x.arc(s.x,s.y,r,0,6.2832);x.fill();
-  if(s.l===2){x.fillStyle='rgba('+s.c+','+a*.18+')';x.beginPath();x.arc(s.x,s.y,r*3.2,0,6.2832);x.fill();}
+  if(s.x>W+8)s.x=-8;if(s.y>H+8)s.y=-8;
+  var a=l.a*s.s*(.65+.35*Math.sin(now*s.t+s.p));
+  x.globalAlpha=a>1?1:a;
+  var r=l.r*s.s;x.drawImage(SP[s.c],s.x-r,s.y-r,2*r,2*r);
  }
+ x.globalAlpha=1;
 }
-function loop(t){var dt=Math.min((t-last)/1000||0,.1);last=t;draw(dt);requestAnimationFrame(loop)}
-init();addEventListener('resize',init);
-if(!still)requestAnimationFrame(loop);
+function loop(t){tid=requestAnimationFrame(loop);if(t-last<33)return;var dt=Math.min((t-last)/1000||0,.1);last=t;draw(dt)}
+var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(init,150)});
+init();
+if(!still)tid=requestAnimationFrame(loop);
 })();
 </script>
 <script src="js/astronomy.js"></script>

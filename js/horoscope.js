@@ -469,6 +469,129 @@ const D = {
   }
 };
 
+D.en.v = {
+  moon: [
+    "With the Moon in Aries, feelings arrive fast and want action before explanation.",
+    "With the Moon in Taurus, comfort, good food and touch steady the mood.",
+    "With the Moon in Gemini, the mind skips from thought to thought and curiosity sets the pace.",
+    "With the Moon in Cancer, the heart turns homeward and small kindnesses count double.",
+    "With the Moon in Leo, the mood asks for warmth, play and a little applause.",
+    "With the Moon in Virgo, order soothes you and details finally make sense.",
+    "With the Moon in Libra, the day leans toward balance, beauty and good company.",
+    "With the Moon in Scorpio, feelings run deep and little escapes your notice.",
+    "With the Moon in Sagittarius, restlessness turns into a taste for adventure and honest talk.",
+    "With the Moon in Capricorn, the mood is sober, practical and quietly determined.",
+    "With the Moon in Aquarius, you feel freer at a distance, drawn to friends and fresh ideas.",
+    "With the Moon in Pisces, the edges blur; dreams, music and intuition speak louder than logic."
+  ],
+  sun: [
+    "The Sun in Aries sets the season in motion and rewards a quick, brave start.",
+    "The Sun in Taurus slows the pace and rewards patience, pleasure and steady hands.",
+    "The Sun in Gemini fills the days with conversations, errands and ideas worth sharing.",
+    "The Sun in Cancer turns attention to home, family and the people you protect.",
+    "The Sun in Leo brings out confidence, generosity and a taste for the spotlight.",
+    "The Sun in Virgo favours tidy plans, good habits and quiet competence.",
+    "The Sun in Libra tilts the scales toward fairness, partnership and beauty.",
+    "The Sun in Scorpio pulls attention beneath the surface, where the real story lives.",
+    "The Sun in Sagittarius lifts the gaze toward distant goals and big questions.",
+    "The Sun in Capricorn rewards structure, ambition and the long view.",
+    "The Sun in Aquarius favours originality, friendship and unconventional solutions.",
+    "The Sun in Pisces softens the season and invites imagination, rest and compassion."
+  ],
+  pl2: [
+    "The Sun asks you to stand in your own light instead of borrowing someone else's.",
+    "The Moon colours the hours; let your mood tell you what it needs rather than argue with it.",
+    "Mercury quickens the mind, so choose your words with care and say the useful thing first.",
+    "Venus invites you to spend time, money and attention on what truly delights you.",
+    "Mars supplies fuel; aim it at one clear task and the day will feel lighter.",
+    "Jupiter makes room for generosity and a bigger picture, if you stay open to it.",
+    "Saturn rewards patience: what you do with discipline now will quietly hold weight later."
+  ],
+  house2: [
+    "The theme is you: how you show up and what you start.",
+    "Resources and self-worth are in focus; notice what you are willing to pay for.",
+    "Messages, short trips and everyday talk carry more meaning than they seem to.",
+    "Home and belonging ask for a little tenderness and tidying.",
+    "Joy, creativity and flirtation want a place in the schedule.",
+    "Daily routines and wellbeing respond well to one small adjustment.",
+    "Other people stand in the spotlight; partnerships deserve your honest attention.",
+    "Shared money, trust and old patterns surface and ask to be handled openly.",
+    "Curiosity pulls you outward toward study, travel and bigger ideas.",
+    "Work and reputation are visible now; choose what you want to be known for.",
+    "Friends, networks and long-range hopes bring support if you ask.",
+    "Quiet, solitude and sleep restore what the busy hours wear down."
+  ],
+  close: [
+    "Take one honest breath before you decide anything big.",
+    "Let the evening be lighter than the day.",
+    "Notice what already works; it is easy to overlook.",
+    "A small kindness to yourself is a good place to start.",
+    "Trust what repeats, and question what only shouts.",
+    "Leave a little room in the plan for surprise."
+  ]
+};
+D.fi.v = {
+  moon: [
+    "Kuun ollessa Oinaassa tunteet syttyvät nopeasti ja haluavat tekoja ennen selityksiä.",
+    "Kuun ollessa Härässä mukavuus, hyvä ruoka ja kosketus tasaavat mielialaa.",
+    "Kuun ollessa Kaksosissa mieli hyppii ajatuksesta toiseen ja uteliaisuus antaa tahdin.",
+    "Kuun ollessa Ravussa sydän suuntaa kotiin ja pienet ystävällisyydet merkitsevät tuplasti.",
+    "Kuun ollessa Leijonassa mieli kaipaa lämpöä, leikkiä ja hieman hyväksyntää.",
+    "Kuun ollessa Neitsyessä järjestys rauhoittaa ja yksityiskohdat loksahtavat paikoilleen.",
+    "Kuun ollessa Vaa’assa päivä kallistuu tasapainoon, kauneuteen ja hyvään seuraan.",
+    "Kuun ollessa Skorpionissa tunteet kulkevat syvällä eikä juuri mikään jää huomaamatta.",
+    "Kuun ollessa Jousimiehessä levottomuus muuttuu seikkailunhaluksi ja rehelliseksi puheeksi.",
+    "Kuun ollessa Kauriissa mieliala on raitis, käytännöllinen ja hiljaa päättäväinen.",
+    "Kuun ollessa Vesimiehessä tunnet olosi vapaammaksi etäisyyden päästä ja kaipaat ystäviä ja uusia ideoita.",
+    "Kuun ollessa Kaloissa rajat pehmenevät; unet, musiikki ja intuitio puhuvat kovempaa kuin logiikka."
+  ],
+  sun: [
+    "Aurinko Oinaassa käynnistää kauden ja palkitsee rohkean, nopean alun.",
+    "Aurinko Härässä hidastaa vauhtia ja palkitsee kärsivällisyyden, nautinnon ja tasaiset kädet.",
+    "Aurinko Kaksosissa täyttää päivät keskusteluilla, asioinneilla ja jakamisen arvoisilla ideoilla.",
+    "Aurinko Ravussa kääntää huomion kotiin, perheeseen ja suojelemiisi ihmisiin.",
+    "Aurinko Leijonassa tuo esiin itsevarmuutta, anteliaisuutta ja halua loistaa.",
+    "Aurinko Neitsyessä suosii siistejä suunnitelmia, hyviä tapoja ja hiljaista taitavuutta.",
+    "Aurinko Vaa’assa kallistaa vaakaa oikeudenmukaisuuden, kumppanuuden ja kauneuden suuntaan.",
+    "Aurinko Skorpionissa vetää huomion pinnan alle, jossa todellinen tarina asuu.",
+    "Aurinko Jousimiehessä nostaa katseen kaukaisiin tavoitteisiin ja suuriin kysymyksiin.",
+    "Aurinko Kauriissa palkitsee rakenteen, kunnianhimon ja pitkän tähtäimen.",
+    "Aurinko Vesimiehessä suosii omaperäisyyttä, ystävyyttä ja epätavallisia ratkaisuja.",
+    "Aurinko Kaloissa pehmentää kauden ja kutsuu mielikuvitukseen, lepoon ja myötätuntoon."
+  ],
+  pl2: [
+    "Aurinko kutsuu seisomaan omassa valossasi sen sijaan, että lainaisit toisen.",
+    "Kuu värittää tunnit; anna mielialasi kertoa, mitä se tarvitsee, äläkä väittele sen kanssa.",
+    "Merkurius vilkastuttaa mieltä, joten valitse sanasi huolella ja sano hyödyllisin asia ensin.",
+    "Venus kutsuu käyttämään aikaa, rahaa ja huomiota siihen, mikä todella ilahduttaa.",
+    "Mars antaa polttoainetta; suuntaa se yhteen selvään tehtävään, niin päivä tuntuu kevyemmältä.",
+    "Jupiter tekee tilaa anteliaisuudelle ja isommalle kuvalle, jos pysyt avoimena.",
+    "Saturnus palkitsee kärsivällisyyden: se, minkä teet nyt kurinalaisesti, kantaa myöhemmin hiljaa."
+  ],
+  house2: [
+    "Teemana olet sinä: miten tulet esiin ja mitä aloitat.",
+    "Resurssit ja itsearvostus ovat esillä; huomaa, mistä olet valmis maksamaan.",
+    "Viestit, lyhyet matkat ja arkipuhe merkitsevät enemmän kuin miltä näyttää.",
+    "Koti ja kuulumisen tunne kaipaavat hieman hellyyttä ja siivousta.",
+    "Ilo, luovuus ja flirtti haluavat paikan aikataulussa.",
+    "Arkirutiinit ja hyvinvointi vastaavat hyvin yhteen pieneen säätöön.",
+    "Muut ihmiset ovat valokeilassa; kumppanuudet ansaitsevat rehellisen huomiosi.",
+    "Yhteinen raha, luottamus ja vanhat kaavat nousevat esiin ja pyytävät avointa käsittelyä.",
+    "Uteliaisuus vetää ulospäin opiskeluun, matkoihin ja isompiin ajatuksiin.",
+    "Työ ja maine ovat nyt näkyvillä; valitse, minkä haluat tulla tunnetuksi.",
+    "Ystävät, verkostot ja pitkän aikavälin toiveet tuovat tukea, jos pyydät.",
+    "Hiljaisuus, yksinolo ja uni palauttavat sen, minkä kiireiset tunnit kuluttavat."
+  ],
+  close: [
+    "Hengitä rauhassa ennen kuin päätät mitään suurta.",
+    "Anna illan olla päivää kevyempi.",
+    "Huomaa se, mikä jo toimii; sen ohittaa helposti.",
+    "Pieni ystävällisyys itseäsi kohtaan on hyvä alku.",
+    "Luota siihen, mikä toistuu, ja kyseenalaista se, mikä vain huutaa.",
+    "Jätä suunnitelmaan pieni tila yllätykselle."
+  ]
+};
+
 const nm = x => ((x % 360) + 360) % 360;
 const signedAngle = x => ((x + 540) % 360) - 180;
 const localNoon = date => new Date(date.getFullYear(), date.getMonth(), date.getDate(), 12);
@@ -477,26 +600,31 @@ const addLocalDays = (date, days) => {
   d.setDate(d.getDate() + days);
   return d;
 };
+const LC = new Map(), SC = new Map();
 const lon = (b, d) => {
-  const v = b === "Moon" ? AE.GeoMoon(d) : AE.GeoVector(AE.Body[b], d, true);
-  return AE.Ecliptic(v).elon;
+  const k = b + d.getTime();
+  let v = LC.get(k);
+  if (v === undefined) {
+    v = AE.Ecliptic(b === "Moon" ? AE.GeoMoon(d) : AE.GeoVector(AE.Body[b], d, true)).elon;
+    if (LC.size > 30000) LC.clear();
+    LC.set(k, v);
+  }
+  return v;
 };
 
-// Positions are geocentric ecliptic longitudes in the tropical zodiac.
-// Central differences avoid the one-sided direction error near stations.
+// Geocentric tropical ecliptic longitudes; results are cached per day.
 function sky(date) {
-  const d = localNoon(date);
-  const before = new Date(d.getTime() - 6 * 3600e3);
-  const after = new Date(d.getTime() + 6 * 3600e3);
-  return BODY.map((b, i) => {
+  const d = localNoon(date), ck = d.getTime(), hit = SC.get(ck);
+  if (hit) return hit;
+  const before = new Date(ck - 6 * 3600e3), after = new Date(ck + 6 * 3600e3);
+  const res = BODY.map((b, i) => {
     const l = nm(lon(b, d));
     const speed = signedAngle(lon(b, after) - lon(b, before)) / 0.5;
-    return {
-      i, lon: l, sign: Math.floor(l / 30), speed,
-      retro: i > 1 && speed < -0.0001,
-      stationary: i > 1 && Math.abs(speed) < 0.03
-    };
+    return { i, lon: l, sign: Math.floor(l / 30), speed, retro: i > 1 && speed < -0.0001, stationary: i > 1 && Math.abs(speed) < 0.03 };
   });
+  if (SC.size > 400) SC.clear();
+  SC.set(ck, res);
+  return res;
 }
 
 function allAspects(pl, skipMoon) {
@@ -517,45 +645,33 @@ function allAspects(pl, skipMoon) {
 function angleDiffAt(a, b, time) {
   return Math.abs(signedAngle(lon(BODY[a], time) - lon(BODY[b], time)));
 }
-
 function aspectOrbAt(a, b, angle, time) {
   return Math.abs(angleDiffAt(a, b, time) - angle);
 }
 
-// Search the whole interval at 3-hour resolution, then refine the closest
-// point with golden-section minimization. Returns the closest timestamp.
-function closestAspect(a, b, angle, start, end) {
-  const step = 3 * 3600e3;
-  let bestMs = start.getTime(), bestOrb = Infinity;
-  for (let ms = start.getTime(); ms <= end.getTime(); ms += step) {
-    const orb = aspectOrbAt(a, b, angle, new Date(ms));
-    if (orb < bestOrb) { bestOrb = orb; bestMs = ms; }
-  }
-  const lo0 = Math.max(start.getTime(), bestMs - step);
-  const hi0 = Math.min(end.getTime(), bestMs + step);
-  let lo = lo0, hi = hi0;
-  const gr = (Math.sqrt(5) - 1) / 2;
-  let x1 = hi - gr * (hi - lo), x2 = lo + gr * (hi - lo);
-  let f1 = aspectOrbAt(a, b, angle, new Date(x1));
-  let f2 = aspectOrbAt(a, b, angle, new Date(x2));
-  for (let i = 0; i < 36; i++) {
-    if (f1 > f2) {
-      lo = x1; x1 = x2; f1 = f2;
-      x2 = lo + gr * (hi - lo);
-      f2 = aspectOrbAt(a, b, angle, new Date(x2));
-    } else {
-      hi = x2; x2 = x1; f2 = f1;
-      x1 = hi - gr * (hi - lo);
-      f1 = aspectOrbAt(a, b, angle, new Date(x1));
-    }
+// Golden-section search for the closest approach inside [lo, hi] (ms).
+function refineAspect(a, b, angle, lo, hi) {
+  const gr = (Math.sqrt(5) - 1) / 2, f = t => aspectOrbAt(a, b, angle, new Date(t));
+  let x1 = hi - gr * (hi - lo), x2 = lo + gr * (hi - lo), f1 = f(x1), f2 = f(x2);
+  for (let i = 0; i < 26; i++) {
+    if (f1 > f2) { lo = x1; x1 = x2; f1 = f2; x2 = lo + gr * (hi - lo); f2 = f(x2); }
+    else { hi = x2; x2 = x1; f2 = f1; x1 = hi - gr * (hi - lo); f1 = f(x1); }
   }
   const ms = (lo + hi) / 2;
-  return { date: new Date(ms), o: aspectOrbAt(a, b, angle, new Date(ms)) };
+  return { date: new Date(ms), o: f(ms) };
 }
 
-// Time span around the exact moment when the orb stays within maxOrb degrees.
+// One coarse longitude table per period; every search below reads from it.
+function grid(start, days) {
+  const y = start.getFullYear(), m = start.getMonth(), dd = start.getDate();
+  const t0 = new Date(y, m, dd).getTime(), t1 = new Date(y, m, dd + days).getTime();
+  const step = (days === 1 ? 3 : 6) * 3600e3, n = Math.ceil((t1 - t0) / step);
+  const L = BODY.map(b => { const r = []; for (let k = 0; k <= n; k++) r.push(nm(lon(b, new Date(t0 + k * step)))); return r; });
+  return { t0, t1, step, n, L };
+}
+
 function aspectWindow(a, b, angle, center, maxOrb) {
-  const step = 3 * 3600e3, limit = 20 * 86400e3, c = center.getTime();
+  const step = 6 * 3600e3, limit = 20 * 86400e3, c = center.getTime();
   let lo = c, hi = c;
   while (lo > c - limit && aspectOrbAt(a, b, angle, new Date(lo - step)) <= maxOrb) lo -= step;
   while (hi < c + limit && aspectOrbAt(a, b, angle, new Date(hi + step)) <= maxOrb) hi += step;
@@ -563,21 +679,21 @@ function aspectWindow(a, b, angle, center, maxOrb) {
 }
 
 function periodAspects(start, days, skipMoon) {
-  const startTime = new Date(start.getFullYear(), start.getMonth(), start.getDate());
-  const end = new Date(start.getFullYear(), start.getMonth(), start.getDate() + days);
-  const out = [];
+  const g = grid(start, days), out = [];
   for (let a = 0; a < BODY.length; a++) {
     for (let b = a + 1; b < BODY.length; b++) {
       if (skipMoon && (a === 1 || b === 1)) continue;
-      ASP.forEach(([angle, maxOrb], k) => {
-        const closest = closestAspect(a, b, angle, startTime, new Date(end.getTime() - 1));
-        if (closest.o <= maxOrb) out.push({ a, b, k, angle, o: closest.o, date: closest.date });
+      const diff = g.L[a].map((v, k) => Math.abs(signedAngle(v - g.L[b][k])));
+      ASP.forEach(([angle, maxOrb], ai) => {
+        let bi = 0, bo = Infinity;
+        for (let j = 0; j <= g.n; j++) { const o = Math.abs(diff[j] - angle); if (o < bo) { bo = o; bi = j; } }
+        if (bo > maxOrb + 2) return;
+        const c = refineAspect(a, b, angle, Math.max(g.t0, g.t0 + (bi - 1) * g.step), Math.min(g.t1 - 1, g.t0 + (bi + 1) * g.step));
+        if (c.o <= maxOrb) out.push({ a, b, k: ai, angle, o: c.o, date: c.date });
       });
     }
   }
-  return out.sort((x, y) => x.o - y.o).slice(0, 6).map(x => ({
-    ...x, win: aspectWindow(x.a, x.b, x.angle, x.date, 2)
-  }));
+  return out.sort((x, y) => (Math.round(x.o * 100) - Math.round(y.o * 100)) || (x.date - y.date)).slice(0, 6).map(x => ({ ...x, win: aspectWindow(x.a, x.b, x.angle, x.date, 2) }));
 }
 
 function aspects(pl, skipMoon, date) {
@@ -587,60 +703,58 @@ function aspects(pl, skipMoon, date) {
 
 function findSignIngress(planet, loDate, hiDate, oldSign) {
   let lo = loDate.getTime(), hi = hiDate.getTime();
-  for (let i = 0; i < 42; i++) {
+  for (let i = 0; i < 32; i++) {
     const mid = (lo + hi) / 2;
-    const sign = Math.floor(nm(lon(BODY[planet], new Date(mid))) / 30);
-    if (sign === oldSign) lo = mid;
-    else hi = mid;
+    if (Math.floor(nm(lon(BODY[planet], new Date(mid))) / 30) === oldSign) lo = mid; else hi = mid;
   }
   return new Date(hi);
 }
 
 function periodChanges(start, days) {
-  const changes = [];
-  const startTime = new Date(start.getFullYear(), start.getMonth(), start.getDate());
-  const end = new Date(start.getFullYear(), start.getMonth(), start.getDate() + days);
-  const step = 6 * 3600e3;
+  const g = grid(start, days), changes = [], H6 = 6 * 3600e3;
   for (let i = 0; i < BODY.length; i++) {
     if (i === 1) continue;
-    let previousTime = new Date(startTime.getTime());
-    let previousSign = Math.floor(nm(lon(BODY[i], previousTime)) / 30);
-    for (let ms = previousTime.getTime() + step; ms <= end.getTime() + step; ms += step) {
-      const time = new Date(Math.min(ms, end.getTime()));
-      const currentSign = Math.floor(nm(lon(BODY[i], time)) / 30);
-      if (currentSign !== previousSign) {
-        const exact = findSignIngress(i, previousTime, time, previousSign);
-        changes.push({ type: "sign", planet: i, from: previousSign, to: currentSign, date: exact });
-      }
-      previousTime = time;
-      previousSign = currentSign;
-      if (ms >= end.getTime()) break;
+    for (let k = 1; k <= g.n; k++) {
+      const s0 = Math.floor(g.L[i][k - 1] / 30), s1 = Math.floor(g.L[i][k] / 30);
+      if (s0 === s1) continue;
+      const date = findSignIngress(i, new Date(g.t0 + (k - 1) * g.step), new Date(g.t0 + k * g.step), s0);
+      if (date.getTime() < g.t1) changes.push({ type: "sign", planet: i, from: s0, to: s1, date });
     }
   }
-  // Detect stations by locating a change in the sign of daily longitudinal speed.
+  const spd = (i, t) => signedAngle(lon(BODY[i], new Date(t + H6)) - lon(BODY[i], new Date(t - H6)));
   for (let i = 2; i < BODY.length; i++) {
-    let prev = new Date(startTime.getTime());
-    let prevSpeed = signedAngle(lon(BODY[i], new Date(prev.getTime() + 6 * 3600e3)) -
-      lon(BODY[i], new Date(prev.getTime() - 6 * 3600e3)));
-    for (let ms = prev.getTime() + 12 * 3600e3; ms <= end.getTime(); ms += 12 * 3600e3) {
-      const t = new Date(ms);
-      const speed = signedAngle(lon(BODY[i], new Date(ms + 6 * 3600e3)) -
-        lon(BODY[i], new Date(ms - 6 * 3600e3)));
-      if ((prevSpeed < 0 && speed >= 0) || (prevSpeed > 0 && speed <= 0)) {
-        let lo = prev.getTime(), hi = ms;
-        const retroBefore = prevSpeed < 0;
-        for (let n = 0; n < 36; n++) {
-          const mid = (lo + hi) / 2;
-          const v = signedAngle(lon(BODY[i], new Date(mid + 6 * 3600e3)) -
-            lon(BODY[i], new Date(mid - 6 * 3600e3)));
-          if ((v < 0) === retroBefore) lo = mid; else hi = mid;
-        }
-        changes.push({ type: "motion", planet: i, retro: !retroBefore, date: new Date((lo + hi) / 2) });
-      }
-      prev = t; prevSpeed = speed;
+    const d = [];
+    for (let k = 0; k < g.n; k++) d.push(signedAngle(g.L[i][k + 1] - g.L[i][k]));
+    for (let k = 1; k < d.length; k++) {
+      if (!((d[k - 1] < 0 && d[k] >= 0) || (d[k - 1] > 0 && d[k] <= 0))) continue;
+      const retroBefore = d[k - 1] < 0;
+      let lo = g.t0 + (k - 1) * g.step, hi = g.t0 + (k + 1) * g.step;
+      for (let n = 0; n < 24; n++) { const mid = (lo + hi) / 2; if ((spd(i, mid) < 0) === retroBefore) lo = mid; else hi = mid; }
+      const date = new Date((lo + hi) / 2);
+      if (date.getTime() >= g.t0 && date.getTime() < g.t1) changes.push({ type: "motion", planet: i, retro: !retroBefore, date });
     }
   }
   return changes.sort((a, b) => a.date - b.date);
+}
+
+// Everything that does not depend on the sign, computed once per date + length.
+const PC = new Map();
+function period(base, days) {
+  const key = base.getTime() + "|" + days;
+  let p = PC.get(key);
+  if (p) return p;
+  const daily = [];
+  for (let d = 0; d < days; d++) daily.push(sky(addLocalDays(base, d)));
+  const pl = daily[Math.floor((days - 1) / 2)];
+  p = {
+    pl, daily,
+    ev: days === 1 ? [] : moonEvents(base, days),
+    asp: days === 1 ? aspects(pl, false, base) : periodAspects(base, days, true),
+    ch: days === 1 ? [] : periodChanges(base, days)
+  };
+  if (PC.size > 40) PC.clear();
+  PC.set(key, p);
+  return p;
 }
 
 const fmtD = (d, lang) => lang === "fi" ? `${d.getDate()}.${d.getMonth() + 1}.` : `${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][d.getMonth()]} ${d.getDate()}`;
@@ -716,27 +830,30 @@ function signPicker(key, T) {
     `<button type="button" class="chip${S[key] === i ? ' on' : ''}" aria-pressed="${S[key] === i}" data-k="${key}" data-v="${i}"><b>${g}</b>${T.signs[i]}</button>`).join('') + '</div>';
 }
 
+function rng(seed) {
+  let a = seed >>> 0;
+  return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+}
+
 function forecast(T, pl, sg, show, key, pi, moon, per, activeAspects, changes) {
-  const hv = hash(key), n = [1, 2, 3][per], pool = show.filter(i => i !== 1 || per === 0);
-  const leads = [];
-  for (let k = 0; k < n && k < pool.length; k++) leads.push(pool[(hv + k * 3) % pool.length]);
-  const uniq = leads.filter((v, k) => leads.indexOf(v) === k);
-  const seen = [];
+  const r = rng(hash(key)), pick = a => a[Math.floor(r() * a.length)], V = T.v;
+  const n = [1, 2, 3][per], pool = show.filter(i => i !== 1 || per === 0).slice();
+  for (let k = pool.length - 1; k > 0; k--) { const j = Math.floor(r() * (k + 1)); [pool[k], pool[j]] = [pool[j], pool[k]]; }
+  const uniq = pool.slice(0, n), seen = [];
+  const mood = per === 0 ? V.moon[moon.sign] : V.sun[pl[0].sign];
+  const opener = r() < .5 ? T.fcOpen[sg] : mood;
   const para = uniq.map((i, k) => {
     const hh = houseOf(pl[i].sign, sg), again = seen.includes(hh);
     seen.push(hh);
-    return (k === 0 ? T.fcOpen[sg] + " " : "") + T.fcPlanet[i] + (again ? "" : " " + T.fcHouse[hh - 1]);
+    return (k === 0 ? opener + " " : "") + (r() < .5 ? T.fcPlanet[i] : V.pl2[i]) + (again ? "" : " " + (r() < .5 ? T.fcHouse[hh - 1] : V.house2[hh - 1]));
   });
   const tail = [T.fcMoon[pi]];
   const A = activeAspects[0];
   if (A) tail.push(T.fcBeneath(`${T.pl[A.a]} (${T.kw[A.a]})`, `${T.pl[A.b]} (${T.kw[A.b]})`, T.fcAsp[A.k]));
-  if (changes.length) {
-    const c = changes[0];
-    if (c.type === "sign") {
-      tail.push(T.pl[c.planet] + (S.lang === "fi" ? ` siirtyy ${T.signs[c.to]}-merkkiin ${fmtD(c.date, S.lang)}.` : ` enters ${T.signs[c.to]} on ${fmtD(c.date, S.lang)}.`));
-    }
-  }
-  tail.push(T.fcClose[sg]);
+  const c = changes.find(x => x.type === "sign");
+  if (c) tail.push(T.pl[c.planet] + (S.lang === "fi" ? ` siirtyy ${T.signs[c.to]}-merkkiin ${fmtD(c.date, S.lang)}.` : ` enters ${T.signs[c.to]} on ${fmtD(c.date, S.lang)}.`));
+  if (tail.length > 1 && r() < .5) tail.reverse();
+  tail.push(r() < .5 ? T.fcClose[sg] : pick(V.close));
   para.push(tail.join(" "));
   return para.map(x => `<p>${x}</p>`).join("");
 }
@@ -768,73 +885,68 @@ function scoreArea(planet, area, sign, pl) {
   return clamp(Math.round(score), 1, 5);
 }
 
-function scoreAreaForPeriod(area, sign, start, days, midpointSky) {
-  if (days === 1) return scoreArea(midpointSky[[3, 4, 5, 6][area]], area, sign, midpointSky);
+function scoreAreaForPeriod(area, sign, daily) {
   let total = 0;
-  for (let day = 0; day < days; day++) {
-    const pl = sky(addLocalDays(start, day));
-    total += scoreArea(pl[[3, 4, 5, 6][area]], area, sign, pl);
-  }
-  return clamp(Math.round(total / days), 1, 5);
+  daily.forEach(pl => { total += scoreArea(pl[[3, 4, 5, 6][area]], area, sign, pl); });
+  return clamp(Math.round(total / daily.length), 1, 5);
 }
 
-function bestDay(start, days, sign) {
-  let best = { date: start, score: -Infinity };
-  for (let day = 0; day < days; day++) {
-    const date = addLocalDays(start, day), pl = sky(date);
+function bestDay(base, daily, sign) {
+  let best = { i: 0, score: -Infinity };
+  daily.forEach((pl, i) => {
     const score = [3, 4, 5, 6].reduce((sum, idx, area) => sum + scoreArea(pl[idx], area, sign, pl), 0);
-    if (score > best.score) best = { date, score };
-  }
-  return best.date;
+    if (score > best.score) best = { i, score };
+  });
+  return addLocalDays(base, best.i);
 }
 
 function reading(T) {
+  const fi = S.lang === "fi";
   const base = new Date(S.date.getFullYear(), S.date.getMonth(), S.date.getDate());
-  const days = [1, 7, 30][S.per];
-  const mid = addLocalDays(base, Math.floor((days - 1) / 2));
-  const pl = sky(mid), sg = S.sign, key = iso(base) + sg + S.per;
+  const days = [1, 7, 30][S.per], P = period(base, days), pl = P.pl, ev = P.ev;
+  const mid = addLocalDays(base, Math.floor((days - 1) / 2)), sg = S.sign, key = iso(base) + sg + S.per;
   const show = [[1, 2, 3, 4], [0, 2, 3, 4], [0, 3, 4, 5, 6]][S.per];
   const moon = pl[1], ph = AE.MoonPhase(localNoon(mid)), pi = Math.floor(nm(ph + 22.5) / 45) % 8;
-  const ev = S.per === 0 ? [] : moonEvents(base, days);
   const fpi = ev.length ? (ev.find(e => e.q === 0 || e.q === 2) || ev[0]).idx : pi;
-  const activeAspects = S.per === 0 ? aspects(pl, false, base) : periodAspects(base, days, true);
-  const changes = S.per === 0 ? [] : periodChanges(base, days);
   const end = addLocalDays(base, days - 1);
-  const rng = S.per === 0 ? iso(base) : iso(base) + " – " + iso(end);
-  let h = `<div class="grid two"><div class="card"><div style="max-width:300px;margin:auto">${wheel(pl, sg, T)}</div><p class="note" style="text-align:center">${T.signs[sg]} ${SG[sg]}</p></div><div class="card">`;
-  h += `<h2>${SG[sg]} ${T.signs[sg]} · ${T.per[S.per]} · ${rng}</h2>`;
-  h += `<p><b>${T.themeL}:</b> ${T.theme[houseOf(moon.sign, sg) - 1]}</p><p class="q">${T.ques[sg][hash(key) % 3]}</p>`;
+  const rng2 = S.per === 0 ? fmtFull(base, S.lang) : fmtD(base, S.lang) + " – " + fmtFull(end, S.lang);
+  const hv = hash(key), lucky = bestDay(base, P.daily, sg);
+
+  let h = `<div class="grid two"><aside class="card side"><div class="wheelbox">${wheel(pl, sg, T)}</div>`;
+  h += `<div class="sidename">${SG[sg]} ${T.signs[sg]}</div><div class="chips2"><span>${T.el[sg % 4]}</span><span>${T.mo[sg % 3]}</span></div>`;
+  h += `<div class="lucky">${[`${T.numL}: ${1 + hv % 9}`, `${T.colL}: ${T.col[(moon.sign + sg) % 12]}`, `${T.stL}: ${T.stone[sg]}`, `${T.dayL}: ${T.day[lucky.getDay()]} (${fmtD(lucky, S.lang)})`].map(x => `<span>${x}</span>`).join("")}</div></aside>`;
+
+  h += `<div class="card main"><div class="head"><h2>${SG[sg]} ${T.signs[sg]}</h2><span class="rng">${T.per[S.per]} · ${rng2}</span></div>`;
+  h += `<div class="badge">${T.theme[houseOf(moon.sign, sg) - 1]}</div><p class="q">${T.ques[sg][hv % 3]}</p>`;
+  h += forecast(T, pl, sg, show, key, fpi, moon, S.per, P.asp, P.ch);
+
+  h += `<div class="areas">`;
+  [3, 4, 5, 6].forEach((_, n) => {
+    const r = scoreAreaForPeriod(n, sg, P.daily);
+    h += `<div class="area"><b>${T.areas[n]}</b> ${stars(r)}<span>${T.arT[n][r <= 2 ? 0 : r === 3 ? 1 : 2]}</span></div>`;
+  });
+  h += `</div>`;
+
+  h += `<details class="more"><summary>${fi ? "Taivas ja ajoitukset" : "Sky & timing"}</summary>`;
   if (!ev.length) h += `<p>${PG[1]} ${T.moonIn(T.signs[moon.sign], T.phase[pi].toLowerCase())} ${T.phaseT[pi]}</p>`;
-  else h += `<h3>${T.moonL}</h3>` + ev.map(e => `<p>${PG[1]} <b>${fmtD(e.date, S.lang)}</b> – ${T.phase[e.idx]} (${T.signs[e.sign]}). ${T.phaseT[e.idx]}</p>`).join("");
-  h += `<h3>${T.sky}${S.per === 0 ? "" : S.lang === "fi" ? " (jakson keskikohta)" : " (period midpoint)"}</h3>`;
+  else h += ev.map(e => `<p>${PG[1]} <b>${fmtD(e.date, S.lang)}</b> – ${T.phase[e.idx]} (${T.signs[e.sign]}). ${T.phaseT[e.idx]}</p>`).join("");
   show.forEach(i => {
     const p = pl[i], hh = houseOf(p.sign, sg);
-    h += `<p>${T.pline(PG[i], T.pl[i], T.signs[p.sign], T.hs(T.ord(hh), T.house[hh - 1]))} ${T.adv[hh - 1]}${p.retro ? T.retroP[i] : ""}${p.stationary ? (S.lang === "fi" ? " Planeetta on lähes pysähdyksissä." : " The planet is near a station.") : ""}</p>`;
+    h += `<p>${T.pline(PG[i], T.pl[i], T.signs[p.sign], T.hs(T.ord(hh), T.house[hh - 1]))} ${T.adv[hh - 1]}${p.retro ? T.retroP[i] : ""}${p.stationary ? (fi ? " Planeetta on lähes pysähdyksissä." : " The planet is near a station.") : ""}</p>`;
   });
-  if (changes.length) {
-    h += `<h3>${S.lang === "fi" ? "Muutokset jakson aikana" : "Changes during the period"}</h3>`;
-    changes.forEach(c => {
-      const date = `${fmtD(c.date, S.lang)} ${fmtTime(c.date, S.lang)}`;
-      if (c.type === "sign") h += `<p><b>${date}</b> · ${T.pl[c.planet]}: ${T.signs[c.from]} → ${T.signs[c.to]}</p>`;
-      else h += `<p><b>${date}</b> · ${T.pl[c.planet]} ${c.retro ? (S.lang === "fi" ? "alkaa perääntyä" : "turns retrograde") : (S.lang === "fi" ? "päättää perääntymisen" : "turns direct")}</p>`;
-    });
-  }
-  if (changes.length || activeAspects.length) h += `<p class="note">${T.localTimeNote}</p>`;
-  activeAspects.forEach(x => {
-    const A = pl[x.a], B = pl[x.b];
-    const label = x.o < 0.01 ? T.exact : T.closest;
-    const dateLabel = x.date ? `<span class="note">${label} ${fmtD(x.date, S.lang)} ${fmtTime(x.date, S.lang)} · </span>` : "";
-    h += `<p>${dateLabel}${PG[A.i]} ${T.pl[A.i]} ${T.aspN[x.k]} ${PG[B.i]} ${T.plC ? T.plC[B.i][T.aspC[x.k]] : T.pl[B.i]}${T.aspPost ? T.aspPost[x.k] : ""}: ${T.kw[A.i]} ↔ ${T.kw[B.i]} – ${T.aspT[x.k]} ${x.win ? ` <span class="note">(${S.lang === "fi" ? "vaikuttaa" : "in effect"} ${fmtD(x.win.from, S.lang)}–${fmtD(x.win.to, S.lang)})</span>` : ""}</p>`;
+  P.ch.forEach(c => {
+    const date = `${fmtD(c.date, S.lang)} ${fmtTime(c.date, S.lang)}`;
+    if (c.type === "sign") h += `<p><b>${date}</b> · ${T.pl[c.planet]}: ${T.signs[c.from]} → ${T.signs[c.to]}</p>`;
+    else h += `<p><b>${date}</b> · ${T.pl[c.planet]} ${c.retro ? (fi ? "alkaa perääntyä" : "turns retrograde") : (fi ? "päättää perääntymisen" : "turns direct")}</p>`;
   });
-  h += `<h3>${T.fcL}</h3>` + forecast(T, pl, sg, show, key, fpi, moon, S.per, activeAspects, changes);
-  h += `<h3>${T.areas.join(" · ")}</h3>`;
-  [3, 4, 5, 6].forEach((pi2, n) => {
-    const p = pl[pi2], r = scoreAreaForPeriod(n, sg, base, days, pl);
-    h += `<p><b>${T.areas[n]}</b> ${stars(r)}<br>${T.arT[n][r <= 2 ? 0 : r === 3 ? 1 : 2]}</p>`;
+  P.asp.forEach(x => {
+    const A = pl[x.a], B = pl[x.b], label = x.o < 0.01 ? T.exact : T.closest;
+    const dl = x.date ? `<span class="note">${label} ${fmtD(x.date, S.lang)} ${fmtTime(x.date, S.lang)} · </span>` : "";
+    h += `<p>${dl}${PG[A.i]} ${T.pl[A.i]} ${T.aspN[x.k]} ${PG[B.i]} ${T.plC ? T.plC[B.i][T.aspC[x.k]] : T.pl[B.i]}${T.aspPost ? T.aspPost[x.k] : ""}: ${T.kw[A.i]} ↔ ${T.kw[B.i]} – ${T.aspT[x.k]}${x.win ? ` <span class="note">(${fi ? "vaikuttaa" : "in effect"} ${fmtD(x.win.from, S.lang)}–${fmtD(x.win.to, S.lang)})</span>` : ""}</p>`;
   });
-  const hv = hash(key), lucky = bestDay(base, days, sg), wd = lucky.getDay();
-  h += `<h3>${T.luckyL}</h3><div class="lucky"><span>${T.numL}: ${1 + hv % 9}</span><span>${T.colL}: ${T.col[(moon.sign + sg) % 12]}</span><span>${T.stL}: ${T.stone[sg]}</span><span>${T.dayL}: ${T.day[wd]} (${fmtD(lucky, S.lang)})</span></div>`;
-  return h + `<p class="note">${T.disc}</p></div></div>`;
+  if (P.ch.length || P.asp.length) h += `<p class="note">${T.localTimeNote}</p>`;
+  h += `</details><p class="note">${T.disc}</p></div></div>`;
+  return h;
 }
 
 function signPage(T) {
@@ -879,24 +991,31 @@ function render() {
 }
 
 function init() {
+  let queued = false;
+  const later = () => {
+    if (queued) return;
+    queued = true;
+    // Let the browser paint the pressed state first, then do the heavy work.
+    requestAnimationFrame(() => requestAnimationFrame(() => { queued = false; render(); }));
+  };
   document.addEventListener("click", e => {
     const t = e.target.closest("[data-k],[data-tab],[data-per]");
-    if (e.target.closest("#lb")) { S.lang = S.lang === "en" ? "fi" : "en"; try { localStorage.setItem("horoscope_lang", S.lang); } catch (x) {} return render(); }
+    if (e.target.closest("#lb")) { S.lang = S.lang === "en" ? "fi" : "en"; try { localStorage.setItem("horoscope_lang", S.lang); } catch (x) {} return later(); }
     if (!t) return;
+    const g = t.dataset.k ? `[data-k="${t.dataset.k}"]` : t.dataset.tab ? "[data-tab]" : "[data-per]";
+    document.querySelectorAll(g).forEach(b => b.classList.toggle("on", b === t));
     if (t.dataset.k) S[t.dataset.k] = +t.dataset.v;
     if (t.dataset.tab) S.tab = +t.dataset.tab;
     if (t.dataset.per) S.per = +t.dataset.per;
-    render();
+    later();
   });
-
   document.addEventListener("change", e => {
     if (e.target.id === "dt" && e.target.value) {
       const [y, m, d] = e.target.value.split("-").map(Number);
       S.date = new Date(y, m - 1, d);
-      render();
+      later();
     }
   });
-
   render();
 }
 
