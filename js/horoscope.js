@@ -393,7 +393,7 @@ const D = {
       "Hyvä hetki istuttaa aikomus.",
       "Ota ensimmäinen käytännön askel.",
       "Päätökset ja ponnistelu tuottavat nyt tulosta.",
-      "Hio, säätö ja jatka.",
+      "Hio, säädä ja jatka.",
       "Asiat tulevat valoon; juhli tai päästä irti.",
       "Jaa oppimaasi.",
       "Päästä irti siitä, mikä ei enää toimi.",
@@ -453,7 +453,7 @@ const D = {
       ["Alkuaineet", "Tuli (Oinas, Leijona, Jousimies) toimii, Maa (Härkä, Neitsyt, Kauris) rakentaa, Ilma (Kaksonen, Vaaka, Vesimies) ajattelee ja yhdistää, Vesi (Rapu, Skorpioni, Kalat) tuntee."],
       ["Laadut", "Aloittavat merkit avaavat vuodenajat ja hankkeet, vakaat ylläpitävät, muuttuvat mukautuvat ja päättävät vuodenajat."],
       ["Planeetat", "Aurinko = identiteetti, Kuu = tunteet, Merkurius = mieli, Venus = rakkaus ja arvot, Mars = tarmo, Jupiter = kasvu, Saturnus = rakenne. Perinteinen hallitseminen käyttää seitsemää näkyvää planeettaa; moderni astrologia lisää Uranuksen, Neptunuksen ja Pluton."],
-      ["Peräntymät", "Planeetta vaikuttaa tulevan Maasta katsottuna taaksepäin. Symbolisesti se kutsuu tarkistamaan, miettimään uudelleen ja tekemään uudelleen. Tunnetuin on Merkuriuksen retrogradio."],
+      ["Peräntymät", "Planeetta näyttää Maasta katsottuna liikkuvan taaksepäin. Symbolisesti se kutsuu tarkistamaan, miettimään uudelleen ja tekemään uudelleen. Tunnetuin on Merkuriuksen retrogradio."],
       ["Huoneet", "Aurinkomerkkihoroskoopeissa käytetään merkkihuoneita omasta merkistä laskien: oma merkkisi on 1. huone, seuraava merkki 2. huone ja niin edelleen. Kulkeva planeetta valaisee kyseistä elämänaluetta."],
       ["Aspektit", "Planeettojen väliset kulmat: yhtymä 0° (sulautuminen), sekstiili 60° (helppous), neliö 90° (jännite), trigoni 120° (virtaus), oppositio 180° (tasapaino)."],
       ["Trooppinen eläinrata", "Sovellus käyttää trooppista eläinrataa: merkit alkavat maaliskuun päiväntasauksesta, eivät tähtikuvioista."],
@@ -830,32 +830,64 @@ function signPicker(key, T) {
     `<button type="button" class="chip${S[key] === i ? ' on' : ''}" aria-pressed="${S[key] === i}" data-k="${key}" data-v="${i}"><b>${g}</b>${T.signs[i]}</button>`).join('') + '</div>';
 }
 
-function rng(seed) {
-  let a = seed >>> 0;
-  return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const X = root.HoroscopeTexts || (typeof require !== 'undefined' ? (require('./texts.js'), root.HoroscopeTexts) : null);
+// Running number of the day / week / month: the next period always gets the next variant.
+const dayNo = d => Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400e3);
+const timeNo = (d, per) => per === 0 ? dayNo(d) : per === 1 ? Math.floor(dayNo(d) / 7) : d.getFullYear() * 12 + d.getMonth();
+const rot = (list, n) => list[((n % list.length) + list.length) % list.length];
+// Which transiting body sets the theme: day = Moon, week = Venus, month = Sun.
+const THEME_BODY = [1, 3, 0];
+const RULER_BODY = [4, 3, 2, 1, 0, 5, 6]; // index in rl -> index in BODY
+const elemRel = (a, b) => a % 4 === b % 4 ? 0 : (a + b) % 2 === 0 ? 1 : 2;
+
+function pools() {
+  const T = D[S.lang], x = X[S.lang];
+  return {
+    open: sg => [T.fcOpen[sg], ...x.open[sg]],
+    ques: sg => [...T.ques[sg], ...x.ques[sg]],
+    theme: h => [T.theme[h - 1], ...x.theme[h - 1]],
+    house: h => [T.fcHouse[h - 1], T.v.house2[h - 1], ...x.house[h - 1]],
+    planet: i => [T.fcPlanet[i], T.v.pl2[i], ...x.planet[i]],
+    moon: i => [T.fcMoon[i], ...x.moon[i]],
+    close: sg => [T.fcClose[sg], ...T.v.close, ...x.close],
+    area: (a, lvl) => [T.arT[a][lvl], ...x.area[a][lvl]],
+    adv: h => [T.adv[h - 1], ...x.adv[h - 1]],
+    asp: k => [T.aspT[k], ...x.asp[k]]
+  };
 }
 
-function forecast(T, pl, sg, show, key, pi, moon, per, activeAspects, changes) {
-  const r = rng(hash(key)), pick = a => a[Math.floor(r() * a.length)], V = T.v;
-  const n = [1, 2, 3][per], pool = show.filter(i => i !== 1 || per === 0).slice();
-  for (let k = pool.length - 1; k > 0; k--) { const j = Math.floor(r() * (k + 1)); [pool[k], pool[j]] = [pool[j], pool[k]]; }
-  const uniq = pool.slice(0, n), seen = [];
-  const mood = per === 0 ? V.moon[moon.sign] : V.sun[pl[0].sign];
-  const opener = r() < .5 ? T.fcOpen[sg] : mood;
-  const para = uniq.map((i, k) => {
-    const hh = houseOf(pl[i].sign, sg), again = seen.includes(hh);
-    seen.push(hh);
-    return (k === 0 ? opener + " " : "") + (r() < .5 ? T.fcPlanet[i] : V.pl2[i]) + (again ? "" : " " + (r() < .5 ? T.fcHouse[hh - 1] : V.house2[hh - 1]));
+function forecast(T, pl, sg, t, pi, per, activeAspects, changes) {
+  const x = X[S.lang], P = pools();
+  const rulerI = RULER_BODY[RUL[sg][1]], ruler = pl[rulerI];
+  const areaOf = i => T.house[houseOf(pl[i].sign, sg) - 1];
+  const lead = pl[THEME_BODY[per]];
+
+  const intro = [rot(P.open(sg), t), rot(x.elem[elemRel(lead.sign, sg)], t + sg)];
+
+  // Planets that matter now come first: a sign change, then rotation through the rest.
+  const show = [[1, 2, 3, 4], [0, 2, 3, 4], [0, 3, 4, 5, 6]][per];
+  const changing = changes.filter(c => c.type === "sign" && show.includes(c.planet)).map(c => c.planet);
+  const rotated = show.map((_, k) => rot(show, t + sg + k));
+  const chosen = [...new Set([...changing.slice(0, 1), ...rotated])].slice(0, [1, 2, 3][per]);
+  const seen = [];
+  const body = chosen.map((i, k) => {
+    const h = houseOf(pl[i].sign, sg), again = seen.includes(h);
+    seen.push(h);
+    return rot(P.planet(i), t + sg + i) + (again ? "" : " " + rot(P.house(h), t + sg + k + i));
   });
-  const tail = [T.fcMoon[pi]];
-  const A = activeAspects[0];
-  if (A) tail.push(T.fcBeneath(`${T.pl[A.a]} (${T.kw[A.a]})`, `${T.pl[A.b]} (${T.kw[A.b]})`, T.fcAsp[A.k]));
-  const c = changes.find(x => x.type === "sign");
-  if (c) tail.push(T.pl[c.planet] + (S.lang === "fi" ? ` siirtyy ${T.signs[c.to]}-merkkiin ${fmtD(c.date, S.lang)}.` : ` enters ${T.signs[c.to]} on ${fmtD(c.date, S.lang)}.`));
-  if (tail.length > 1 && r() < .5) tail.reverse();
-  tail.push(r() < .5 ? T.fcClose[sg] : pick(V.close));
-  para.push(tail.join(" "));
-  return para.map(x => `<p>${x}</p>`).join("");
+
+  const sky = [rot(x.rulerL, t + sg)(T.pl[rulerI], areaOf(rulerI))];
+  if (ruler.retro) sky.push(x.rulerR(T.pl[rulerI]));
+  sky.push(rot(P.moon(pi), t + sg));
+
+  const tail = [];
+  const A = activeAspects.length ? rot(activeAspects.slice(0, 3), sg) : null;
+  if (A) tail.push(T.fcBeneath(`${T.pl[A.a]} (${T.kw[A.a]})`, `${T.pl[A.b]} (${T.kw[A.b]})`, T.fcAsp[A.k]), rot(x.aspArea, t + sg)(areaOf(A.a)));
+  const c = changes.find(y => y.type === "sign");
+  if (c) tail.push(rot(x.chg, t + sg)(T.pl[c.planet], T.signs[c.to], fmtD(c.date, S.lang), T.house[houseOf(c.to, sg) - 1]));
+  tail.push(rot(P.close(sg), t * 5 + sg * 2));
+
+  return [intro.join(" "), ...body, sky.join(" "), tail.join(" ")].map(y => `<p>${y}</p>`).join("");
 }
 
 function scoreArea(planet, area, sign, pl) {
@@ -905,6 +937,7 @@ function reading(T) {
   const base = new Date(S.date.getFullYear(), S.date.getMonth(), S.date.getDate());
   const days = [1, 7, 30][S.per], P = period(base, days), pl = P.pl, ev = P.ev;
   const mid = addLocalDays(base, Math.floor((days - 1) / 2)), sg = S.sign, key = iso(base) + sg + S.per;
+  const t = timeNo(base, S.per), V = pools();
   const show = [[1, 2, 3, 4], [0, 2, 3, 4], [0, 3, 4, 5, 6]][S.per];
   const moon = pl[1], ph = AE.MoonPhase(localNoon(mid)), pi = Math.floor(nm(ph + 22.5) / 45) % 8;
   const fpi = ev.length ? (ev.find(e => e.q === 0 || e.q === 2) || ev[0]).idx : pi;
@@ -917,13 +950,14 @@ function reading(T) {
   h += `<div class="lucky">${[`${T.numL}: ${1 + hv % 9}`, `${T.colL}: ${T.col[(moon.sign + sg) % 12]}`, `${T.stL}: ${T.stone[sg]}`, `${T.dayL}: ${T.day[lucky.getDay()]} (${fmtD(lucky, S.lang)})`].map(x => `<span>${x}</span>`).join("")}</div></aside>`;
 
   h += `<div class="card main"><div class="head"><h2>${SG[sg]} ${T.signs[sg]}</h2><span class="rng">${T.per[S.per]} · ${rng2}</span></div>`;
-  h += `<div class="badge">${T.theme[houseOf(moon.sign, sg) - 1]}</div><p class="q">${T.ques[sg][hv % 3]}</p>`;
-  h += forecast(T, pl, sg, show, key, fpi, moon, S.per, P.asp, P.ch);
+  const themeHouse = houseOf(pl[THEME_BODY[S.per]].sign, sg);
+  h += `<div class="badge">${rot(V.theme(themeHouse), t + sg)}</div><p class="q">${rot(V.ques(sg), t)}</p>`;
+  h += forecast(T, pl, sg, t, fpi, S.per, P.asp, P.ch);
 
   h += `<div class="areas">`;
   [3, 4, 5, 6].forEach((_, n) => {
     const r = scoreAreaForPeriod(n, sg, P.daily);
-    h += `<div class="area"><b>${T.areas[n]}</b> ${stars(r)}<span>${T.arT[n][r <= 2 ? 0 : r === 3 ? 1 : 2]}</span></div>`;
+    h += `<div class="area"><b>${T.areas[n]}</b> ${stars(r)}<span>${rot(V.area(n, r <= 2 ? 0 : r === 3 ? 1 : 2), t + sg + n)}</span></div>`;
   });
   h += `</div>`;
 
@@ -932,7 +966,7 @@ function reading(T) {
   else h += ev.map(e => `<p>${PG[1]} <b>${fmtD(e.date, S.lang)}</b> – ${T.phase[e.idx]} (${T.signs[e.sign]}). ${T.phaseT[e.idx]}</p>`).join("");
   show.forEach(i => {
     const p = pl[i], hh = houseOf(p.sign, sg);
-    h += `<p>${T.pline(PG[i], T.pl[i], T.signs[p.sign], T.hs(T.ord(hh), T.house[hh - 1]))} ${T.adv[hh - 1]}${p.retro ? T.retroP[i] : ""}${p.stationary ? (fi ? " Planeetta on lähes pysähdyksissä." : " The planet is near a station.") : ""}</p>`;
+    h += `<p>${T.pline(PG[i], T.pl[i], T.signs[p.sign], T.hs(T.ord(hh), T.house[hh - 1]))} ${rot(V.adv(hh), t + sg + i)}${p.retro ? T.retroP[i] : ""}${p.stationary ? (fi ? " Planeetta on lähes pysähdyksissä." : " The planet is near a station.") : ""}</p>`;
   });
   P.ch.forEach(c => {
     const date = `${fmtD(c.date, S.lang)} ${fmtTime(c.date, S.lang)}`;
@@ -942,7 +976,7 @@ function reading(T) {
   P.asp.forEach(x => {
     const A = pl[x.a], B = pl[x.b], label = x.o < 0.01 ? T.exact : T.closest;
     const dl = x.date ? `<span class="note">${label} ${fmtD(x.date, S.lang)} ${fmtTime(x.date, S.lang)} · </span>` : "";
-    h += `<p>${dl}${PG[A.i]} ${T.pl[A.i]} ${T.aspN[x.k]} ${PG[B.i]} ${T.plC ? T.plC[B.i][T.aspC[x.k]] : T.pl[B.i]}${T.aspPost ? T.aspPost[x.k] : ""}: ${T.kw[A.i]} ↔ ${T.kw[B.i]} – ${T.aspT[x.k]}${x.win ? ` <span class="note">(${fi ? "vaikuttaa" : "in effect"} ${fmtD(x.win.from, S.lang)}–${fmtD(x.win.to, S.lang)})</span>` : ""}</p>`;
+    h += `<p>${dl}${PG[A.i]} ${T.pl[A.i]} ${T.aspN[x.k]} ${PG[B.i]} ${T.plC ? T.plC[B.i][T.aspC[x.k]] : T.pl[B.i]}${T.aspPost ? T.aspPost[x.k] : ""}: ${T.kw[A.i]} ↔ ${T.kw[B.i]} – ${rot(V.asp(x.k), t + sg + x.a + x.b)}${x.win ? ` <span class="note">(${fi ? "vaikuttaa" : "in effect"} ${fmtD(x.win.from, S.lang)}–${fmtD(x.win.to, S.lang)})</span>` : ""}</p>`;
   });
   if (P.ch.length || P.asp.length) h += `<p class="note">${T.localTimeNote}</p>`;
   h += `</details><p class="note">${T.disc}</p></div></div>`;
@@ -1020,6 +1054,6 @@ function init() {
 }
 
 if (typeof document !== "undefined") init();
-root.HoroscopeEngine = { sky, aspects, allAspects, periodAspects, periodChanges, compat, houseOf, scoreArea, moonEvents };
+root.HoroscopeEngine = { S, D, reading, sky, aspects, allAspects, periodAspects, periodChanges, compat, houseOf, scoreArea, moonEvents };
 
 })(typeof window !== "undefined" ? window : globalThis);
